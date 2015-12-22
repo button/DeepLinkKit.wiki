@@ -20,6 +20,11 @@ Add the following line to your Podfile.
 pod "DeepLinkKit"
 ```
 
+You can import DeepLink Kit as follows:
+```objc
+#import <DeepLinkKit/DeepLinkKit.h>
+```
+
 ## The Router
 
 To get started, you'll create an instance of `DPLDeepLinkRouter`. Since the URLs are received in your `AppDelegate`, create a property for your router and initialize it in `-application:didFinishLaunchingWithOptions:`.
