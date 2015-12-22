@@ -1,1 +1,1 @@
-Welcome to the DeepLinkKit wiki!
+[DeepLink Kit Integration Guide](DeepLink Kit Integration Guide)
