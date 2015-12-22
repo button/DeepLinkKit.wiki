@@ -20,7 +20,7 @@ Add the following line to your Podfile.
 pod "DeepLinkKit"
 ```
 
-You can import DeepLink Kit as follows:
+Import DeepLink Kit as follows:
 ```objc
 #import <DeepLinkKit/DeepLinkKit.h>
 ```
